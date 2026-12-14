@@ -1,0 +1,15 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "blackswan-kernel"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+build = "build.rs"
+
+[dependencies]
+blackswan-core = { path = "../core" }
+aya = "0.12"
+libc = "0.2"
+
+[dev-dependencies]
+blackswan-replay = { path = "../replay" }
